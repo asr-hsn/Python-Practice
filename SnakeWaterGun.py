@@ -16,6 +16,8 @@ def mapper(computer):
         print("Computer chooses GUN")
         return "g"      
 
+print("""      
+     Snake🐍 - Water💦 - Gun🔫""")
 
 print("""
       ---------RULES---------
